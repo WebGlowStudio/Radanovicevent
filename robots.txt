@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://webglowstudio.github.io/Radanovicevent/sitemap.xml
+Disallow: /
